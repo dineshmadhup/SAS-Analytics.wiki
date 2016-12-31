@@ -1,5 +1,9 @@
 **Data File: Coffee.txt**
 
+esp w cap d cap w kon w ice w kon d esp d kon w ice d esp d
+cap w esp d cap d Kon d . d kon w esp d cap w ice w kon w
+kon w kon w ice d esp d kon w esp d esp w kon w cap w kon w
+
 ## Code:
 
      ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-19-PROC-FREQ-statement.html";

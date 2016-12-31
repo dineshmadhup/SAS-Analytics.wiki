@@ -1,4 +1,4 @@
-### How to use PROC FREQ statement using COFEE.TXT file to manipulate the data in SAS?
+### Objective: How to use PROC FREQ statement using COFEE.TXT file to manipulate the data in SAS?
 
 **Data File: Coffee.txt**
 

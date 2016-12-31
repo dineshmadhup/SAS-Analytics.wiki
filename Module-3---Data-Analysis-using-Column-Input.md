@@ -7,17 +7,17 @@ VisitingTeam$ 1-20 ConcessionSales 21-24 <br>
 BleacherSales 25-28 <br>
 OurHits 29-31 TheirHits 32-34 OurRuns 35-37 TheirRuns 38-40; <br>
 DATALINES; <br>
-Columbia Peaches     35  67  1 10  2   1   <br>    
-Plains Peanuts      210      2  5  0   2   <br>   
-Gilroy Garlics 	      151035 12 11  7 6    <br>       
-Sacramento Tomatoes 124  85 15  4  9   1   <br>    
+Columbia Peaches     35  67  1 10  2   1 <br>    
+Plains Peanuts      210      2  5  0   2 <br>   
+Gilroy Garlics 	      151035 12 11  7 6 <br>       
+Sacramento Tomatoes 124  85 15  4  9   1 <br>    
 ; <br>
 RUN; <br>
 PROC PRINT DATA=sales; <br>
-TITLE "Module-3-Exercise"<br>
-FOOTNOTE "SPRING 2016";
-RUN;
-ODS HTML CLOSE;
+TITLE "Module-3-Exercise" <br>
+FOOTNOTE "SPRING 2016"; <br> 
+RUN; <br>
+ODS HTML CLOSE; <br>
 
 ## Output:
 

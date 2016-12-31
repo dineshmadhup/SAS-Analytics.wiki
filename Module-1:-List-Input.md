@@ -4,9 +4,7 @@
 <head>
 <meta name="Generator" content="SAS Software Version 9.4, see www.sas.com">
 <meta http-equiv="Content-type" content="text/html; charset=utf-8">
-<h1> This is my SAS Exercises of week-5</h1>
-<h4 style="text-align: center;"> Hi, Welcome to my SAS website. </h4>
-<h4 style="text-align: center;"> Hope you could find some of achievement here.</h4>
+
 <style type="text/css">
 <!--
 .aftercaption

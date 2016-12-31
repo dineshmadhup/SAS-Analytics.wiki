@@ -2,62 +2,29 @@
 
 ## Code:
 
-`ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-1-EXERCISE-1.html";` <br>
-`DATA uspresidents;` <br>
-`INPUT President$ Party$ Number;` <br>
-`DATALINES;` <br>
-`Adams F2` <br>
-`Lincoln R 16` <br>
-`Grant R 18` <br>
-`Kennedy D 35` <br>
-`;` <br>
-`RUN;` <br>
-`PROC PRINT DATA = uspresidents;` <br>
-`TITLE "CS589_B_WEEK5_10447";` <br>
-`FOOTNOTE "Spring 2016";` <br>
-`RUN;` <br>
-`ODS HTML CLOSE;` <br>
-
+ODS HTML FILE = "/folders/myfolders/htmlfiles/CS589_B_WEEK5_EXERCISE1_10447.html"; <br>
+DATA uspresidents; <br>
+INPUT President$ Party$ Number; <br>
+DATALINES; <br>
+Adams F2 <br>
+Lincoln R 16 <br>
+Grant R 18 <br>
+Kennedy D 35 <br>
+; <br>
+RUN; <br>
+PROC PRINT DATA = uspresidents; <br>
+TITLE "Module-1-Exercise-1";
+FOOTNOTE "Spring 2016"; <br>
+RUN; <br>
+ODS HTML CLOSE; <br>
 
 
 ### Output:
 
 <html>
-<head>
-<meta name="Generator" content="SAS Software Version 9.4, see www.sas.com">
-<meta http-equiv="Content-type" content="text/html; charset=utf-8">
-
-
-<script language="javascript" type="text/javascript">
-<!-- 
-function startup(){
-
-}
-function shutdown(){
-
-}
-
-//-->
-</script>
-
-</head>
-<body onload="startup()" onunload="shutdown()" class="body">
-
-<script language="javascript" type="text/javascript">
-<!-- 
-var _info = navigator.userAgent
-var _ie = (_info.indexOf("MSIE") > 0
-          && _info.indexOf("Win") > 0
-          && _info.indexOf("Windows 3.1") < 0);
-var _ie64 = _info.indexOf("x64") > 0
-
-//-->
-</script>
-
 <div class="branch">
 <a name="IDX"></a>
 <table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
-
 </table><br>
 <div>
 <div align="center">

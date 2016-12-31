@@ -2,21 +2,21 @@
 
 ## Code:
 
-`ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-1-EXERCISE-1.html";`
-`DATA uspresidents;`
-`INPUT President$ Party$ Number;`
-`DATALINES;`
-`Adams F2`
-`Lincoln R 16`
-`Grant R 18`
-`Kennedy D 35`
-`;`
-`RUN;`
-`PROC PRINT DATA = uspresidents;`
-`TITLE "CS589_B_WEEK5_10447";`
-`FOOTNOTE "Spring 2016";`
-`RUN;`
-`ODS HTML CLOSE;`
+`ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-1-EXERCISE-1.html";` <br>
+`DATA uspresidents;` <br>
+`INPUT President$ Party$ Number;` <br>
+`DATALINES;` <br>
+`Adams F2` <br>
+`Lincoln R 16` <br>
+`Grant R 18` <br>
+`Kennedy D 35` <br>
+`;` <br>
+`RUN;` <br>
+`PROC PRINT DATA = uspresidents;` <br>
+`TITLE "CS589_B_WEEK5_10447";` <br>
+`FOOTNOTE "Spring 2016";` <br>
+`RUN;` <br>
+`ODS HTML CLOSE;` <br>
 
 
 

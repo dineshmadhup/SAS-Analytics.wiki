@@ -21,7 +21,7 @@ INFILE "/folders/myfolders/Precipitation.txt"; <br>
 INPUT City$ State$ NormalRain MeanDaysrain @@; <br>
 RUN; <br>
 PROC PRINT NOOBS DATA = rainfal NOOBS; <br>
-TITLE "Module-5-rainfal-INFILE"; <br>
+TITLE "Module-5-rainfal-Data-Analysis"; <br>
 RUN; <br>
 
 ## Output:

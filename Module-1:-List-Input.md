@@ -1,8 +1,8 @@
-## Using Datalines
-
+# Using Datalines
+## Exercise-1
 ## Code:
 
-ODS HTML FILE = "/folders/myfolders/htmlfiles/CS589_B_WEEK5_EXERCISE1_10447.html"; <br>
+ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-1-EXERCISE-1.html"; <br>
 DATA uspresidents; <br>
 INPUT President$ Party$ Number; <br>
 DATALINES; <br>

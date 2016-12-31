@@ -77,6 +77,27 @@ ODS HTML CLOSE; <br>
 
 <br>
 
+## Exercise-2: Code
+
+ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-1-EXERCISE-2.html"; <br>
+DATA toads; <br>
+INPUT ToadName$ Weight Jump1 Jump2 Jump3; <br>
+DATALINES; <br>
+Lucky 2.3 1.9 . 3.0 <br>
+Spot 4.6 2.5 3.1 .5 <br>
+Tubs 7.1 . . 3.8 <br>
+Hop 4.5 3.2 1.9 2.6 <br>
+Noisy 3.8 1.3 1.8 <br>
+1.5 <br>
+Winner 5.7 . . . <br>
+; <br>
+RUN; <br>
+PROC PRINT DATA=toads; <br>
+TITLE "Module-1-EXERCISE-2"; <br>
+FOOTNOTE "Spring 2016"; <br>
+RUN; <br>
+ODS HTML CLOSE; <br>
+
 ## Output:
 <html>
 <div class="branch">
@@ -172,24 +193,3 @@ ODS HTML CLOSE; <br>
 </body>
 </html>
 
-
-## Exercise-2: Code
-
-ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-1-EXERCISE-2.html"; <br>
-DATA toads; <br>
-INPUT ToadName$ Weight Jump1 Jump2 Jump3; <br>
-DATALINES; <br>
-Lucky 2.3 1.9 . 3.0 <br>
-Spot 4.6 2.5 3.1 .5 <br>
-Tubs 7.1 . . 3.8 <br>
-Hop 4.5 3.2 1.9 2.6 <br>
-Noisy 3.8 1.3 1.8 <br>
-1.5 <br>
-Winner 5.7 . . . <br>
-; <br>
-RUN; <br>
-PROC PRINT DATA=toads; <br>
-TITLE "Module-1-EXERCISE-2"; <br>
-FOOTNOTE "Spring 2016"; <br>
-RUN; <br>
-ODS HTML CLOSE; <br>

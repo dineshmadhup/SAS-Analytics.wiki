@@ -1,27 +1,27 @@
 ## Using Datalines Code:
 
 
-`ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-6-Freeway-Datalines.html"; <br>`
-`DATA freeways; <br>`
-`INPUT Type $ @; <br>`
-	`IF Type = "surface" THEN DELETE; <br>`
-`INPUT Name $ 9-38 AMTraffic PMTraffic; <br>`
-`DATALINES; <br>`
-`freeway 408                           3684 3459 <br>`
-`surface Martin Luther King Jr. Blvd.  1590 1234 <br>`
-`surface Broadway                      1259 1290 <br>`
-`surface Rodeo Dr.                     1890 2067 <br>`
-`freeway 408                           4583 3860 <br>`
-`freeway 408                           2386 2518 <br>`
-`surface Lake Shore Dr.                1590 1234 <br>`
-`surface Pennsylvania Ave.             1259 1290 <br>`
-`; <br>`
-`Run; <br>`
-`PROC PRINT DATA = freeways; <br>`
-`TITLE "Module-6-Freeway-Data-Analysis"; <br>`
-`Footnote "Spring 2016"; <br>`
-`RUN; <br>`
-`ODS HTML CLOSE; <br>`
+ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-6-Freeway-Datalines.html"; <br>
+DATA freeways; <br>
+INPUT Type $ @; <br>
+	IF Type = "surface" THEN DELETE; <br>
+INPUT Name $ 9-38 AMTraffic PMTraffic; <br>
+DATALINES; <br>
+freeway 408                           3684 3459 <br>
+surface Martin Luther King Jr. Blvd.  1590 1234 <br>
+surface Broadway                      1259 1290 <br>
+surface Rodeo Dr.                     1890 2067 <br>
+freeway 408                           4583 3860 <br>
+freeway 408                           2386 2518 <br>
+surface Lake Shore Dr.                1590 1234 <br>
+surface Pennsylvania Ave.             1259 1290 <br>
+; <br>
+Run; <br>
+PROC PRINT DATA = freeways; <br>
+TITLE "Module-6-Freeway-Data-Analysis"; <br>
+Footnote "Spring 2016"; <br>
+RUN; <br>
+ODS HTML CLOSE; <br>
 
 ## Using Infile Code:
 

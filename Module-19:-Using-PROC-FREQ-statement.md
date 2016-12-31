@@ -2,21 +2,21 @@
 
 ## Code:
 
-ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-19-PROC-FREQ-statement.html";
-DATA	orders;
-	INFILE "/folders/myfolders/DataFiles/Coffee.txt";
-	INPUT Coffee $ Window $ @@;
-RUN;
-PROC PRINT DATA=orders;
-TITLE "Module-19-PROC-FREQ-statement";
-TITLE2 "Coffee Data";
-FOOTNOTE "Spring 2016";
+     ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-19-PROC-FREQ-statement.html";
+     DATA	orders;
+	     INFILE "/folders/myfolders/DataFiles/Coffee.txt";
+	     INPUT Coffee $ Window $ @@;
+     RUN;
+     PROC PRINT DATA=orders;
+     TITLE "Module-19-PROC-FREQ-statement";
+     TITLE2 "Coffee Data";
+     FOOTNOTE "Spring 2016";
 
-PROC FREQ DATA=orders;
-	TABLES Window Window * Coffee/NOCOL NOPERCENT NOROW;
+     PROC FREQ DATA=orders;
+	     TABLES Window Window * Coffee/NOCOL NOPERCENT NOROW;
 
-RUN;
-ODS HTML CLOSE;
+    RUN;
+    ODS HTML CLOSE;
 
 ## Output:
 

@@ -1,6 +1,6 @@
 ## Exercise Code:
 
-ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-1-EXERCISE-2.html"; <br>
+ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-2-EXERCISE.html"; <br>
 DATA toads; <br>
 INPUT ToadName$ Weight Jump1 Jump2 Jump3; <br>
 DATALINES; <br>
@@ -27,7 +27,7 @@ ODS HTML CLOSE; <br>
 <a name="IDX"></a>
 <table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
 <tr>
-<td class="c systemtitle">Module-1-EXERCISE-2</td>
+<td class="c systemtitle">Module-2-EXERCISE</td>
 </tr>
 </table><br>
 <div>

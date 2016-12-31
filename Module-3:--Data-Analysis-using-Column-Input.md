@@ -1,4 +1,4 @@
-## Exercise-1 Code:
+## Using Datalines Code:
 
 ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-3-Exercise-OnionRing.html"; <br>
 DATA	sales; <br>
@@ -19,7 +19,7 @@ FOOTNOTE "SPRING 2016"; <br>
 RUN; <br>
 ODS HTML CLOSE; <br>
 
-## Exercise-2: Code
+## Using Infile Code:
 
 ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-3-EXERCISE-2_OnionRing_INFILE.html"; <br>
 DATA	sales; <br>
@@ -36,50 +36,7 @@ FOOTNOTE "SPRING 2016"; <br>
 RUN; <br>
 ODS HTML CLOSE; <br>
 
-## Exercise-3: Code
-
-DATA	sales; <br>
-INFILE "/folders/myfolders/OnionRing.txt"; <br>
-INPUT <br>
-VisitingTeam$ 1-20 ConcessionSales 21-24 <br>
-BleacherSales 25-28 <br>
-OurHits 29-31 TheirHits 32-34 OurRuns 35-37 TheirRuns 38-40; <br>
-RUN; <br>
-PROC PRINT DATA=sales; <br>
-OPTIONS NODATE; <br>
-TITLE "Module-3-EXERCISE-3"; <br>
-FOOTNOTE "SPRING 2016"; <br>
-RUN; <br>
-
-## Exercise-4: Code
-
-DATA	sales; <br>
-INFILE "/folders/myfolders/OnionRing.txt"; <br>
-INPUT <br>
-VisitingTeam$ 1-20 ConcessionSales 21-24 <br>
-BleacherSales 25-28 <br>
-OurHits 29-31 TheirHits 32-34 OurRuns 35-37 TheirRuns 38-40; <br>
-
-RUN; <br>
-PROC PRINT DATA=sales; <br>
-TITLE "Module-3-EXERCISE-4"; <br>
-FOOTNOTE "SPRING 2016"; <br>
-RUN; <br>
-
-## Exercise-5: Code
-
-DATA	sales; <br>
-INFILE "/folders/myfolders/OnionRing.txt"; <br>
-INPUT <br>
-VisitingTeam$ 1-20 ConcessionSales 21-24 <br>
-BleacherSales 25-28 <br>
-OurHits 29-31 TheirHits 32-34 OurRuns 35-37 TheirRuns 38-40; <br>
-RUN; <br>
-PROC PRINT DATA=sales; <br>
-FOOTNOTE "Spring 2016"; <br>
-RUN; <br>
-
-## Exercise-1 Output:
+## Output:
 
 <html>
 <div class="branch">

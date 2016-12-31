@@ -1,14 +1,14 @@
 ## Code:
 
-ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-14-Proc-Import-Band2.html";
-PROC IMPORT datafile="/folders/myfolders/DataFiles/Band2.csv"
+     ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-14-Proc-Import-Band2.html";
+     PROC IMPORT datafile="/folders/myfolders/DataFiles/Band2.csv"
 			OUT=music REPLACE;
-RUN;
-PROC PRINT DATA=music;
-TITLE "Module-14-Proc-Import";
-Footnote "Spring 2016";
-RUN;
-ODS HTML CLOSE;
+     RUN;
+     PROC PRINT DATA=music;
+     TITLE "Module-14-Proc-Import";
+     Footnote "Spring 2016";
+     RUN;
+     ODS HTML CLOSE;
 
 ## Output:
 

@@ -1,24 +1,24 @@
 ## Code:
 
-ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-15-IF-THEN-DO-Loop.html";
-DATA sportscars;
-INFILE "/folders/myfolders/DataFiles/UsedCars.txt";
-INPUT Model $ Year Make $ Seats Color $;
-IF Year < 1975
+     ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-15-IF-THEN-DO-Loop.html";
+     DATA sportscars;
+     INFILE "/folders/myfolders/DataFiles/UsedCars.txt";
+     INPUT Model $ Year Make $ Seats Color $;
+     IF Year < 1975
 	THEN Status = "Classic";
-IF Model = "Corvette" OR Model = "Camaro"
+     IF Model = "Corvette" OR Model = "Camaro"
 	THEN Make = "Chevy";
-IF Model = "Miata"
+     IF Model = "Miata"
 	THEN DO;
 		MAKE = "Mazda";
 		Seats = 2;
-END;
-RUN;
-PROC PRINT DATA = sportscars;
-TITLE "Module-15-IF-THEN-DO-Loop";
-FOOTNOTE "Spring 2016";
-RUN;
-ODS HTML CLOSE;
+     END;
+     RUN;
+     PROC PRINT DATA = sportscars;
+     TITLE "Module-15-IF-THEN-DO-Loop";
+     FOOTNOTE "Spring 2016";
+     RUN;
+     ODS HTML CLOSE;
 
 ## Output:
 

@@ -147,7 +147,7 @@
 <a name="IDX2"></a>
 <table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
 <tr>
-<td class="c systemtitle">CS589_B_WEEK12_10447</td>
+<td class="c systemtitle">Module 18: Using PROC SQL Statement and Inner Join</td>
 </tr>
 </table><br>
 <div>

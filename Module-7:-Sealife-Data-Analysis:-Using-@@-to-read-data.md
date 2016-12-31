@@ -1,5 +1,4 @@
 ## Using Datalines Code:
-### Reading data using @@
 
 ODS HTML FILE = "/folders/myfolders/Module-7-sealife-datalines.html"; <br>
 DATA marine; <br>
@@ -19,7 +18,6 @@ ODS HTML CLOSE; <br>
 
 
 ## Using Infile Code:
-### Using @@ to read data
 
 ODS HTML FILE = "/folders/myfoldersModule-7-sealife-infile.html"; <br>
 DATA marine; <br>

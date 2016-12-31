@@ -1,4 +1,4 @@
-Welcome to the SAS-Analytics wiki!
+## Welcome to the SAS-Analytics wiki!
 
 [Module 1: List Input](https://github.com/dineshmadhup/SAS-Analytics/wiki/Module-1:-List-Input)
 

@@ -1,6 +1,7 @@
 ## Using Datalines
 
 ## Code:
+`
 ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-1-EXERCISE-1.html";
 DATA uspresidents;
 INPUT President$ Party$ Number;
@@ -16,6 +17,8 @@ TITLE "CS589_B_WEEK5_10447";
 FOOTNOTE "Spring 2016";
 RUN;
 ODS HTML CLOSE;
+`
+
 
 ### Output:
 

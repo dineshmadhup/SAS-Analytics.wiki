@@ -70,9 +70,7 @@ ODS HTML CLOSE; <br>
 </div>
 <br>
 <table class="systitleandfootercontainer" width="100%" cellspacing="1" cellpadding="1" rules="none" frame="void" border="0" summary="Page Layout">
-<tr>
-<td class="c systemfooter">Spring 2016</td>
-</tr>
+
 </table><br>
 </div>
 </body>

@@ -1,6 +1,5 @@
 # Using Datalines
-## Exercise-1
-## Code:
+## Exercise-1: Code
 
 ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-1-EXERCISE-1.html"; <br>
 DATA uspresidents; <br>

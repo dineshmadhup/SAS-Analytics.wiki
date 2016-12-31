@@ -1,19 +1,19 @@
 ## Code:
 
-ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-10-Address-Data-TRUNCOVER.html";
-DATA hoomeaddress;
-INFILE "/folders/myfolders/Address.txt" TRUNCOVER;
-INPUT
-		Name $ 1-13
-		Number 15-18
-		Street $ 20-37;
-;
-RUN;
-PROC PRINT DATA = hoomeaddress;
-TITLE "Module-10-Address-Data-TRUNCOVER";
-Footnote "Spring 2016";
-RUN;
-ODS HTML CLOSE;
+ODS HTML FILE = "/folders/myfolders/htmlfiles/Module-10-Address-Data-TRUNCOVER.html"; <br>
+DATA hoomeaddress; <br>
+INFILE "/folders/myfolders/Address.txt" TRUNCOVER; <br>
+INPUT <br>
+		Name $ 1-13 <br>
+		Number 15-18 <br>
+		Street $ 20-37; <br>
+; <br>
+RUN; <br>
+PROC PRINT DATA = hoomeaddress; <br>
+TITLE "Module-10-Address-Data-TRUNCOVER"; <br>
+Footnote "Spring 2016"; <br>
+RUN; <br>
+ODS HTML CLOSE; <br>
 
 ## Output:
 

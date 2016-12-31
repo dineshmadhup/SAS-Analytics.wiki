@@ -5,13 +5,13 @@
      INFILE "/folders/myfolders/DataFiles/UsedCars.txt";
      INPUT Model $ Year Make $ Seats Color $;
      IF Year < 1975
-	THEN Status = "Classic";
+	      THEN Status = "Classic";
      IF Model = "Corvette" OR Model = "Camaro"
-	THEN Make = "Chevy";
+	      THEN Make = "Chevy";
      IF Model = "Miata"
-	THEN DO;
-		MAKE = "Mazda";
-		Seats = 2;
+	      THEN DO;
+		    MAKE = "Mazda";
+		    Seats = 2;
      END;
      RUN;
      PROC PRINT DATA = sportscars;
